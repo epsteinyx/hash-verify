@@ -1,0 +1,9 @@
+README.md
+setup.py
+hash_verify.egg-info/PKG-INFO
+hash_verify.egg-info/SOURCES.txt
+hash_verify.egg-info/dependency_links.txt
+hash_verify.egg-info/entry_points.txt
+hash_verify.egg-info/top_level.txt
+hash_verify_pkg/__init__.py
+hash_verify_pkg/main.py
